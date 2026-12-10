@@ -12,7 +12,7 @@ Abre `index.html` en un navegador. Para probar la instalación PWA o el modo sin
 2. En **Settings → Pages**, elige **Deploy from a branch**, la rama principal y la carpeta `/ (root)`.
 3. Guarda y abre la URL que GitHub Pages indique. En el móvil, abre esa URL en el navegador y selecciona **Añadir a pantalla de inicio** o **Instalar aplicación**.
 
-Al ser una web estática, no necesita servidor de datos. Cada navegador conserva el perfil y los registros en almacenamiento local. Completa tus datos personales en Mi progreso; no están escritos en los archivos del proyecto. En el móvil, **Guardar CSV en Drive** abre el menú de compartir del dispositivo para que elijas Drive (si está disponible). **Descargar CSV** guarda el archivo para abrirlo en Sheets o subirlo manualmente. También puedes usar **Copia JSON** y **Importar** para una copia completa/restauración. GitHub Pages aloja la aplicación, pero no sincroniza registros entre dispositivos.
+Al ser una web estática, no necesita servidor de datos. Cada navegador conserva el perfil y los registros en almacenamiento local. Completa tus datos personales en Mi progreso; no están escritos en los archivos del proyecto. En el móvil, **Guardar CSV en Drive** abre el menú de compartir del dispositivo para que elijas Drive (si está disponible). Si no hay menú de compartir, descarga el CSV y abre Google Drive para subirlo desde Descargas. **Descargar CSV** guarda el archivo para abrirlo en Sheets o subirlo manualmente. También puedes usar **Copia JSON** y **Importar** para una copia completa/restauración. GitHub Pages aloja la aplicación, pero no sincroniza registros entre dispositivos.
 
 ## Privacidad y salud
 

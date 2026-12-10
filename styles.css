@@ -11,3 +11,5 @@ body{font-family:'DM Sans',system-ui,sans-serif;background:var(--paper);color:va
 @media print{.hero{background:white!important}.hero h1,.hero h1 em{color:#20352c!important}.hero .eyebrow,.hero-copy{color:#555!important}}
 
 .drive-button{background:#285b49;color:white;border-color:#285b49;font-weight:700}.drive-button:hover{background:#1d493a;color:white;border-color:#1d493a}.sheets-button{background:#fffefa}@media(max-width:650px){.drive-button,.sheets-button{flex:1 1 46%}}
+
+.drive-help{width:100%;margin:7px 0 0;padding:12px 14px;background:#eef0e7;border:1px solid #e1e6d9;border-radius:10px;color:#526357;font-size:11px;line-height:1.55}.drive-help a{color:#285b49;font-weight:700;margin-left:6px;white-space:nowrap}
