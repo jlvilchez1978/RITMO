@@ -24,3 +24,6 @@ Si una lectura es de 180 mmHg o más de sistólica o 120 mmHg o más de diastól
 
 
 La guía de alcohol distingue calorías de riesgo sanitario: reducir alcohol es especialmente importante con tensión alta. La app muestra una estimación por cerveza, no un cupo recomendado. Consulta con tu profesional sanitario qué hacer según tu hipertensión y medicación.
+
+
+En el menú semanal puedes intercambiar las fichas arrastrándolas o usando **Mover** y eligiendo otra ficha. El orden se conserva en ese navegador; **Restablecer orden** recupera los días originales.
