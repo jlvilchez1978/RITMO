@@ -1,6 +1,6 @@
 # Ritmo · menú y seguimiento
 
-Aplicación web estática en español, pensada para móvil. Incluye el menú semanal inspirado en el PDF adjunto, registro diario de peso y tensión, resumen semanal, gráfica, copia de seguridad JSON y funcionamiento sin conexión tras la primera visita.
+Aplicación web estática en español, pensada para móvil. Incluye un botón que genera un menú mensual rotativo, además del menú semanal inspirado en el PDF adjunto, registro diario de peso y tensión, resumen semanal, gráfica, copia de seguridad JSON y funcionamiento sin conexión tras la primera visita.
 
 ## Abrir en el ordenador
 
